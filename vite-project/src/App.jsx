@@ -1,122 +1,119 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import { useState, useEffect } from 'react';
+import { BrowserRouter, Routes, Route, Navigate, useNavigate } from 'react-router-dom';
+import './css/index.css';
+import './css/searchapp.css';
 
-function App() {
-  const [count, setCount] = useState(0)
+import Top from './topsection.jsx';
+import Login from './login.jsx';
+import Items from './Items.jsx';
+import AdminDashboard from './AdminDashboard.jsx';
+import HelpUs from './help.jsx';
+import { API_BASE_URL } from './api.js';
+
+function AppRoutes() {
+  const [user, setUser] = useState(() => {
+    try {
+      const savedUser = localStorage.getItem('ucu_user');
+      const token = localStorage.getItem('ucu_token');
+      return savedUser && token ? JSON.parse(savedUser) : null;
+    } catch {
+      return null;
+    }
+  });
+  const [sharedItems, setSharedItems] = useState([]);
+  const [initialSearch, setInitialSearch] = useState(() => {
+    return localStorage.getItem('ucu_pending_search') || '';
+  });
+
+  const fetchItems = async () => {
+    try {
+      const res = await fetch(`${API_BASE_URL}/items`);
+      const data = await res.json();
+      if (Array.isArray(data)) setSharedItems(data);
+    } catch (err) {
+      console.error('Failed to fetch items from API:', err);
+    }
+  };
+
+  useEffect(() => {
+    fetchItems();
+  }, []);
+
+  const navigate = useNavigate();
+
+  const handleLoginSuccess = (userData) => {
+    localStorage.setItem('ucu_user', JSON.stringify(userData));
+    setUser(userData);
+    setInitialSearch(localStorage.getItem('ucu_pending_search') || '');
+    fetchItems();
+    if (userData.role === 'admin') {
+      navigate('/admin');
+    } else {
+      navigate('/student');
+    }
+  };
+
+  const handleLogout = () => {
+    setUser(null);
+    localStorage.removeItem('ucu_token');
+    localStorage.removeItem('ucu_user');
+    localStorage.removeItem('ucu_pending_search');
+    navigate('/login');
+  };
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="main-container">
+      <Routes>
+        <Route path="/" element={<Top />} />
+        <Route path="/login" element={<Login loginIsSuccessfull={handleLoginSuccess} />} />
 
-      <div className="ticks"></div>
+        <Route
+          path="/student"
+          element={
+            user?.role === 'student' ? (
+              <Items
+                items={sharedItems}
+                refreshItems={fetchItems}
+                user={user}
+                onLogout={handleLogout}
+                initialSearch={initialSearch}
+              />
+            ) : (
+              <Navigate to="/login" replace />
+            )
+          }
+        />
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+        <Route
+          path="/admin"
+          element={
+            user?.role === 'admin' ? (
+              <AdminDashboard
+                items={sharedItems}
+                refreshItems={fetchItems}
+                user={user}
+                onLogout={handleLogout}
+                initialSearch={initialSearch}
+              />
+            ) : (
+              <Navigate to="/login" replace />
+            )
+          }
+        />
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+        <Route path="/help" element={<HelpUs />} />
+        <Route path="*" element={<Navigate to="/" replace />} />
+      </Routes>
+    </div>
+  );
 }
 
-export default App
+function App() {
+  return (
+    <BrowserRouter>
+      <AppRoutes />
+    </BrowserRouter>
+  );
+}
+
+export default App;

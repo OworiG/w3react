@@ -1,0 +1,127 @@
+body{
+    box-sizing: border-box;
+    margin: 0;
+    
+    
+}
+.back-pic{
+    z-index: -1;
+    opacity:12%;
+    position: fixed;
+}
+.app-title{
+    padding-top: 40px;
+    text-align: left;
+    font-size: 20px;
+    text-align: left;
+    margin-top: 0;
+    /* margin-bottom: 0; */
+}
+.top-content{
+    display: flex;
+    flex-direction: column;
+    
+    /* align-items: center; */
+    
+}
+.admin-btn{
+    position: fixed;
+    right: 80px;
+    transition: 
+    height, 
+    top,
+    background-color 1500ms ;
+    font-size: 20px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-right: 30px;
+    padding-left: 30px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+    cursor: pointer;
+    background-color: transparent;
+    border-style: none;
+    border-bottom: 1px solid purple;
+    box-shadow: 1px 1px 15px 1px rgba(128, 128, 128, 0.288);
+}
+
+.admin-btn:hover{
+background-color:#e91e63;
+border: 1px solid white;
+color: white;
+cursor: pointer;
+height: 100px;
+top: 0;
+
+}
+
+/* .top-right{
+    padding-top: 60px;
+    padding-right: 50px;
+} */
+
+.main-content{
+    /* position: relative; */
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    flex-direction: row;
+    /* border: 2px solid red; */
+   
+}
+.catch-phrase{
+    padding-top: 70px;
+    font-size: 60px;
+    text-align: center;
+    margin: 0;
+    margin-bottom: 15px;
+    
+    color: black;
+}
+
+.main-slogan{
+    margin: 0;
+    text-align: center;
+    font-size: 27px;
+    color: rgb(123, 5, 5);
+    
+    
+}
+
+.top-middle{
+    
+    /* flex-direction: column;   */
+    width: 400px;
+    height: auto;
+    margin-top: 100px;
+    
+}
+
+.top-right{
+    position: relative;
+    padding-top: 40px;
+    padding-right: 50px;
+    
+}
+  
+.top-left{
+    display: flex;
+    justify-content: space-between;
+    min-width: 80px;
+    max-width: 500px;
+    /* flex: 1; */
+    min-width: 0;
+    padding-left: 20px;
+    padding-top: 30px;
+    
+}
+
+.search-content{
+    margin-top: 80px;
+    display: flex;
+    flex: 1;
+    /* align-items: center; */
+    justify-content: center;
+    /* width: 100%; */
+    /* background-color: green; */
+}

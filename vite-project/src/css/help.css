@@ -1,0 +1,79 @@
+.about-parent{
+    
+    display: flex;
+    flex-direction: column;
+    
+
+}
+.about-search{
+    height: 450px;
+    background-color: rgb(2, 2, 37);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-search-icon{
+    height: 80px;   
+}
+
+.about-search-button{
+    border-style: none;
+    background-color: transparent;
+    
+}
+.about-search-area{
+    font-size: 25px;
+    padding-left: 10px;
+    margin-top: 20px;
+    max-width: 600px;
+    height: 50px;
+    flex: 1;
+    color: rgb(209, 201, 201);
+    background-color: rgba(245, 245, 220, 0.267);
+    min-width:200px;
+    border-radius: 10px;
+    border-style: none;
+    border: 1px solid rgba(245, 245, 220, 0.34);
+}
+
+.about-cards{
+    display: flex;
+    flex-direction: rows;
+    justify-content: center;
+    padding-top: 20px;
+    gap: 20px;
+    
+}
+.card{
+
+    margin-top: -130px;
+    padding: 20px;
+    border: 1px solid grey;
+    height: 250px;
+    max-width: 400px;
+    border-radius: 10px;
+    min-width: 300px;
+  
+}
+.card-title{
+    height: 80px;
+    border-bottom: 2px solid black;
+    font-size: 1.1vw;
+    color: white;
+
+}
+.one p{
+font-size: 1.5vw;
+}
+
+.video-clip{
+    margin-top:5px ;
+    border-radius: 10px;
+    min-width: 300px;
+    /* max-width: 500px; */
+}
+.word-attach{
+    height: 60px;
+    display: block;
+}

@@ -1,0 +1,8 @@
+.main-container{
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ /* padding-bottom: 1000px; */
+ font-family: Trebuchet Ms, Arial;
+ 
+}

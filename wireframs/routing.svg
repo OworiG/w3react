@@ -1,0 +1,66 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 944 94" width="944" height="94" id="m1f0281__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m1f0281__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775}</style>
+  <style data-mercat-style="theme-dark">#m1f0281__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f}</style>
+  <style data-mercat-style="type">#m1f0281__root .rect-pill,#m1f0281__root .stadium-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m1f0281__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m1f0281__root .arrow-line,#m1f0281__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}</style>
+  <style data-mercat-style="diagram">#m1f0281__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m1f0281__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m1f0281__node__n0" data-role="step">
+      <rect x="15" y="15" width="166" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="98" y="25" class="m-label t-label label-text" text-anchor="middle">/ (Landing Page)</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n1" data-role="step">
+      <rect x="253" y="15" width="183" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="344.5" y="25" class="m-label t-label label-text" text-anchor="middle">/login (Auth Page)</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n2" data-role="step">
+      <rect x="492.2" y="15" width="129.6" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="557" y="25" class="m-label t-label label-text" text-anchor="middle">Student Role</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n3" data-role="step">
+      <rect x="661" y="15" width="268" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="795" y="25" class="m-label t-label label-text" text-anchor="middle">/student (Student Dashboard)</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n4" data-role="step">
+      <rect x="491.5" y="37" width="114" height="20" rx="10" ry="10" class="m-shape stadium-pill"/>
+      <text x="548.5" y="47" class="m-label t-label label-text" text-anchor="middle">Admin Role</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n5" data-role="step">
+      <rect x="661" y="37" width="234" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="778" y="47" class="m-label t-label label-text" text-anchor="middle">/admin (Admin Dashboard)</text>
+    </g>
+    <g class="m-node shape inner" id="m1f0281__node__n6" data-role="step">
+      <rect x="253" y="59" width="191.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="348.75" y="69" class="m-label t-label label-text" text-anchor="middle">/help (Help Center)</text>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__n0__n1__0" data-role="connector">
+      <line x1="181" y1="25" x2="251.65" y2="25" class="m-path arrow-line" marker-end="url(#m1f0281__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__n1__n2__0" data-role="connector">
+      <line x1="436" y1="25" x2="492.2" y2="25" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__n2__n3__0" data-role="connector">
+      <line x1="621.8" y1="25" x2="659.65" y2="25" class="m-path arrow-line" marker-end="url(#m1f0281__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__pt__n4__0" data-role="connector">
+      <line x1="467.75" y1="47" x2="491.5" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__n4__n5__0" data-role="connector">
+      <line x1="605.5" y1="47" x2="659.65" y2="47" class="m-path arrow-line" marker-end="url(#m1f0281__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__pt__n6__0" data-role="connector">
+      <line x1="212.75" y1="69" x2="251.65" y2="69" class="m-path arrow-line" marker-end="url(#m1f0281__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__pt__pt__0" data-role="connector">
+      <line x1="212.75" y1="25" x2="212.75" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m1f0281__edge__pt__pt__1" data-role="connector">
+      <line x1="467.75" y1="25" x2="467.75" y2="47" class="m-path bus-line"/>
+    </g>
+  </g>
+</svg>

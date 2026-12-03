@@ -1,0 +1,95 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650.5 646" width="650.5" height="646" id="m1895e6__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-heading{font-size:14px;font-weight:600}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m1895e6__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-text:#1f1f1f;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m1895e6__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-text:#e3e3e3;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m1895e6__root .outer-box{fill:var(--m-text);stroke:var(--m-node-stroke);stroke-width:1.75px;fill-opacity:0.06}#m1895e6__root .rect-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m1895e6__root .header-text{fill:var(--m-text);font-size:14px;font-weight:600;white-space:pre}#m1895e6__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m1895e6__root .divider-line{fill:none;stroke:var(--m-node-stroke);stroke-width:1px;stroke-opacity:0.75}#m1895e6__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m1895e6__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-group shape outer cluster" id="m1895e6__group__g0" data-role="group">
+      <rect x="15" y="15" width="620.5" height="616" class="m-shape outer-box"/>
+      <line x1="15" y1="213" x2="635.5" y2="213" class="m-path divider-line"/>
+      <line x1="15" y1="543" x2="635.5" y2="543" class="m-path divider-line"/>
+      <text x="321" y="103" class="m-label t-label label-text" text-anchor="middle">Logged in as: S21B23/001</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n1" data-role="step">
+      <rect x="32" y="125" width="187" height="88" class="m-shape outer-box"/>
+      <text x="121.25" y="158" class="m-label t-heading header-text" text-anchor="middle">Total Logged Items</text>
+      <text x="121.25" y="180" class="m-label t-heading header-text" text-anchor="middle">12</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n2" data-role="step">
+      <rect x="227.5" y="125" width="187" height="88" class="m-shape outer-box"/>
+      <text x="316.75" y="158" class="m-label t-heading header-text" text-anchor="middle">Available to Claim</text>
+      <text x="316.75" y="180" class="m-label t-heading header-text" text-anchor="middle">8</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n3" data-role="step">
+      <rect x="423" y="125" width="187" height="88" class="m-shape outer-box"/>
+      <text x="512.25" y="158" class="m-label t-heading header-text" text-anchor="middle">My Claims &amp; Reports</text>
+      <text x="512.25" y="180" class="m-label t-heading header-text" text-anchor="middle">2</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n4" data-role="step">
+      <rect x="32" y="345" width="178.5" height="176" class="m-shape outer-box"/>
+      <line x1="32" y1="477" x2="210.5" y2="477" class="m-path divider-line"/>
+      <text x="117" y="367" class="m-label t-heading header-text" text-anchor="middle">[Item Image]</text>
+      <text x="117" y="389" class="m-label t-heading header-text" text-anchor="middle">Phone Charger</text>
+      <text x="117" y="411" class="m-label t-heading header-text" text-anchor="middle">[2026-11-24]</text>
+      <text x="117" y="433" class="m-label t-heading header-text" text-anchor="middle">Black laptop</text>
+      <text x="117" y="455" class="m-label t-heading header-text" text-anchor="middle">power adapter...</text>
+      <text x="117" y="499" class="m-label t-label label-text" text-anchor="middle">Main Library [Btn]</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n5" data-role="step">
+      <rect x="236" y="345" width="178.5" height="176" class="m-shape outer-box"/>
+      <line x1="236" y1="477" x2="414.5" y2="477" class="m-path divider-line"/>
+      <text x="321" y="367" class="m-label t-heading header-text" text-anchor="middle">[Item Image]</text>
+      <text x="321" y="389" class="m-label t-heading header-text" text-anchor="middle">Reading Glasses</text>
+      <text x="321" y="411" class="m-label t-heading header-text" text-anchor="middle">[2026-11-25]</text>
+      <text x="321" y="433" class="m-label t-heading header-text" text-anchor="middle">Dark-framed</text>
+      <text x="321" y="455" class="m-label t-heading header-text" text-anchor="middle">prescription...</text>
+      <text x="321" y="499" class="m-label t-label label-text" text-anchor="middle">Chapel       [Btn]</text>
+    </g>
+    <g class="m-node shape outer cluster" id="m1895e6__node__n6" data-role="step">
+      <rect x="440" y="345" width="178.5" height="176" class="m-shape outer-box"/>
+      <line x1="440" y1="477" x2="618.5" y2="477" class="m-path divider-line"/>
+      <text x="525" y="367" class="m-label t-heading header-text" text-anchor="middle">[Item Image]</text>
+      <text x="525" y="389" class="m-label t-heading header-text" text-anchor="middle">Shoe Boots</text>
+      <text x="525" y="411" class="m-label t-heading header-text" text-anchor="middle">[2026-11-26]</text>
+      <text x="525" y="433" class="m-label t-heading header-text" text-anchor="middle">Hiking boots left</text>
+      <text x="525" y="455" class="m-label t-heading header-text" text-anchor="middle">near bleachers...</text>
+      <text x="525" y="499" class="m-label t-label label-text" text-anchor="middle">Agape Field  [Btn]</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n7" data-role="step">
+      <rect x="357" y="60" width="166" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="440" y="70" class="m-label t-label label-text" text-anchor="middle">+ Report Lost Item</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n8" data-role="step">
+      <rect x="534.1" y="60" width="66.8" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="567.5" y="70" class="m-label t-label label-text" text-anchor="middle">Logout</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n9" data-role="step">
+      <rect x="34" y="258" width="208.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="138.25" y="268" class="m-label t-label label-text" text-anchor="middle">All Campus Items (12)</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n10" data-role="step">
+      <rect x="263.5" y="258" width="225.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="376.25" y="268" class="m-label t-label label-text" text-anchor="middle">My Claims &amp; Reports (2)</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n11" data-role="step">
+      <rect x="34" y="302" width="200" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="134" y="312" class="m-label t-label label-text" text-anchor="middle">Search lost items...</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n12" data-role="step">
+      <rect x="246.5" y="302" width="157.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="325.25" y="312" class="m-label t-label label-text" text-anchor="middle">Location: All v</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n13" data-role="step">
+      <rect x="416.5" y="302" width="166" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="499.5" y="312" class="m-label t-label label-text" text-anchor="middle">Date: mm/dd/yyyy</text>
+    </g>
+    <g class="m-node shape inner" id="m1895e6__node__n14" data-role="step">
+      <rect x="287.6" y="577" width="66.8" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="321" y="587" class="m-label t-label label-text" text-anchor="middle">Footer</text>
+    </g>
+    <g class="m-node m-note" id="m1895e6__note__a0" data-role="annotation">
+      <text x="32" y="70" class="m-label t-label annotation-text" text-anchor="start">Student Lost &amp; Found Dashboard</text>
+    </g>
+  </g>
+</svg>

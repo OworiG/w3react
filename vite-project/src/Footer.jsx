@@ -5,7 +5,7 @@ function Footer(){
 
     <div className='footer-parent'>
         <div className="footer-copyright">
-            <p> &#169; Grace, Timothy $ Joel 2026</p>
+            <p> &#169; Joel, Grace, Timothy 2026</p>
         </div>
         <div className="help-button">
             <button className='help-btn'>?</button>

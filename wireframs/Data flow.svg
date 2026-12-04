@@ -1,0 +1,52 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 538.9 190.17" width="538.9" height="190.17" id="m5257e7__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m5257e7__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m5257e7__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-35, -76.92)">
+    <defs>
+      <marker id="m5257e7__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m5257e7__edge__Student__System__0" data-role="connector">
+      <path d="M 147.37 111.55 L 278.79 111.55 Q 284.79 111.55, 284.79 117.55 L 284.79 128.64 Q 284.79 134.64, 290.79 134.64 L 386.92 134.64" class="m-path" marker-end="url(#m5257e7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m5257e7__edge__System__Student__0" data-role="connector">
+      <path d="M 428.92 206.02 L 428.92 222.08 Q 428.92 228.08, 422.92 228.08 L 113.65 228.08 Q 107.65 228.08, 107.65 222.08 L 107.65 131.35" class="m-path" marker-end="url(#m5257e7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m5257e7__edge__System__Admin__0" data-role="connector">
+      <path d="M 459.64 206.02 L 459.64 246.08 Q 459.64 252.08, 453.64 252.08 L 113.65 252.08 Q 107.65 252.08, 107.65 246.08 L 107.65 208.25" class="m-path" marker-end="url(#m5257e7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m5257e7__edge__Admin__System__0" data-role="connector">
+      <path d="M 165.31 188.45 L 278.79 188.45 Q 284.79 188.45, 284.79 182.45 L 284.79 171.36 Q 284.79 165.36, 290.79 165.36 L 386.92 165.36" class="m-path" marker-end="url(#m5257e7__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--stadium" id="m5257e7__node__Student" data-role="vertex">
+      <rect x="67.94" y="93.1" width="79.43" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="107.65" y="111.55" class="m-label t-label" text-anchor="middle">Student</text>
+    </g>
+    <g class="m-node m-node--stadium" id="m5257e7__node__Admin" data-role="vertex">
+      <rect x="50" y="170" width="115.31" height="36.9" rx="18.45" ry="18.45" class="m-shape"/>
+      <text x="107.65" y="188.45" class="m-label t-label" text-anchor="middle">Administrator</text>
+    </g>
+    <g class="m-node m-node--circle" id="m5257e7__node__System" data-role="vertex">
+      <circle cx="444.28" cy="150" r="58.08" class="m-shape"/>
+      <text x="444.28" y="150" class="m-label t-label" text-anchor="middle"><tspan x="444.28" dy="-16.9px">0.0</tspan><tspan x="444.28" dy="16.9px">Lost &amp; Found</tspan><tspan x="444.28" dy="16.9px">System</tspan></text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="189.34" y="107.33" width="190.89" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="284.79" y="118.48" class="m-label t-edge" text-anchor="middle">Lost/Found Report, Claim Request</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="129.34" y="216.93" width="149.38" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="204.03" y="228.08" class="m-label t-edge" text-anchor="middle">Item Listings, Claim Status</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="432.38" y="213.96" width="126.52" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="495.64" y="225.11" class="m-label t-edge" text-anchor="middle">Claim Details to Verify</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="225.94" y="161.14" width="117.69" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="284.79" y="172.29" class="m-label t-edge" text-anchor="middle">Verification Decision</text>
+    </g>
+  </g>
+</svg>

@@ -23,8 +23,6 @@ function SearchApp(){
         </div>
     </div>
 
-      
-
     );
 }
 

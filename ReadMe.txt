@@ -252,7 +252,6 @@ Admin sees insights:
   * Users
   * Items
   * Claims
-  * Chats
 
 ---
 
@@ -270,4 +269,4 @@ If you want, I can next:
 * Give **UI layout for each page**
 * Or show **database schema + API routes**
 
-Just tell me 👍
+Just call us 👍

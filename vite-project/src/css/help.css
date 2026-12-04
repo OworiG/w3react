@@ -11,10 +11,18 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    @media (width<=760px) {
+    background-color: rgb(18, 18, 11);
+        
+    }
 }
 
 .about-search-icon{
     height: 80px;   
+    @media (width<=760px) {
+     height: 0px;
+        
+    }
 }
 
 .about-search-button{
@@ -35,6 +43,11 @@
     border-radius: 10px;
     border-style: none;
     border: 1px solid rgba(245, 245, 220, 0.34);
+    @media (width<=760px) {
+       width: 50%;
+      margin-right: 15px;
+        
+    }
 }
 
 .about-cards{
@@ -43,6 +56,11 @@
     justify-content: center;
     padding-top: 20px;
     gap: 20px;
+
+    @media (width<=760px) {
+        flex-direction: column;
+        gap:15px;
+    }
     
 }
 .card{
@@ -54,6 +72,12 @@
     max-width: 400px;
     border-radius: 10px;
     min-width: 300px;
+
+     @media (width<=760px) {
+        height: 100%;
+        margin-top: 0px;
+        
+    }
   
 }
 .card-title{

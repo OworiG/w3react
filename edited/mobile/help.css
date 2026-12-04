@@ -1,0 +1,124 @@
+.about-parent{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+.about-search{
+    height: 450px;
+    background-color: rgb(2, 2, 37);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 16px;
+}
+
+.about-search-icon{
+    height: 80px;   
+}
+
+.about-search-button{
+    border-style: none;
+    background-color: transparent;
+}
+.about-search-area{
+    font-size: 25px;
+    padding-left: 10px;
+    margin-top: 20px;
+    max-width: 600px;
+    height: 50px;
+    flex: 1;
+    color: rgb(209, 201, 201);
+    background-color: rgba(245, 245, 220, 0.267);
+    min-width: 0;
+    border-radius: 10px;
+    border: 1px solid rgba(245, 245, 220, 0.34);
+}
+
+.about-cards{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px 16px 90px;
+    gap: 20px;
+}
+.card{
+    margin-top: -130px;
+    padding: 20px;
+    border: 1px solid grey;
+    min-height: 250px;
+    max-width: 400px;
+    width: 100%;
+    border-radius: 10px;
+    min-width: 280px;
+    box-sizing: border-box;
+}
+.card-title{
+    min-height: 80px;
+    border-bottom: 2px solid black;
+    font-size: 1.1vw;
+    color: white;
+}
+.one p{
+    font-size: 1.5vw;
+}
+
+.video-clip{
+    margin-top: 5px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+.word-attach{
+    height: 60px;
+    display: block;
+}
+
+/* ============= Mobile Scaling =========== */
+@media (max-width: 768px) {
+    .about-search {
+        height: 240px;
+        padding-top: 40px;
+    }
+
+    .about-search-icon {
+        height: 44px;
+    }
+
+    .about-search-area {
+        font-size: 16px;
+        height: 44px;
+        margin-top: 0;
+    }
+
+    .about-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        margin-top: 0;
+        min-width: 0;
+        height: auto;
+    }
+
+    .card:first-child {
+        margin-top: -40px;
+    }
+
+    .card-title {
+        min-height: auto;
+        font-size: 1rem;
+        color: inherit;
+    }
+
+    .card:first-child .card-title {
+        color: white;
+    }
+
+    .one p {
+        font-size: 1rem;
+    }
+}

@@ -17,6 +17,12 @@
   font-family: "Trebuchet MS", Arial, sans-serif;
   font-size: clamp(0.8rem, 2vw, 1rem);
   padding-left: 10px;
+  @media (width<=760px) {
+    
+    transform: scale(0.2);
+    
+  
+   }
 }
 
 .help-btn {

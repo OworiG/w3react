@@ -245,13 +245,68 @@ Admin sees insights:
   * Matching logic
   * Claims
 
-### Database (MySQL)
+### Database Setup (MySQL) - password on moodle
 
 * Stores:
 
   * Users
   * Items
   * Claims
+
+Schema 
+**backticks can be replaced with quotes if u desire**
+
+-- 1. Create and select the database
+CREATE DATABASE IF NOT EXISTS `ucu_lost_and_found` 
+  CHARACTER SET utf8mb4 
+  COLLATE utf8mb4_0900_ai_ci;
+
+USE `ucu_lost_and_found`;
+
+-- 2. Create the `users` table first (parent table)
+DROP TABLE IF EXISTS `items`;
+DROP TABLE IF EXISTS `users`;
+
+CREATE TABLE `users` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `user_code` varchar(20) NOT NULL,
+  `identifier` varchar(100) NOT NULL,
+  `full_name` varchar(150) NOT NULL,
+  `email` varchar(150) NOT NULL,
+  `password_hash` varchar(255) NOT NULL,
+  `role` enum('Student','Security / Desk Staff','Admin') DEFAULT 'Student',
+  `status` enum('Active','Suspended') DEFAULT 'Active',
+  `joined_date` date DEFAULT (curdate()),
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `uk_user_code` (`user_code`),
+  UNIQUE KEY `uk_identifier` (`identifier`),
+  UNIQUE KEY `uk_email` (`email`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+-- 3. Create the `items` table with foreign keys (child table)
+CREATE TABLE `items` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `title` varchar(150) NOT NULL,
+  `description` text NOT NULL,
+  `location` varchar(100) NOT NULL,
+  `item_date` date NOT NULL,
+  `status` enum('Available','Claim Pending','Lost Report','Claimed / Returned') DEFAULT 'Available',
+  `claimed_by` varchar(100) DEFAULT NULL,
+  `reported_by` varchar(100) DEFAULT NULL,
+  `claim_proof` text,
+  `image_url` varchar(255) DEFAULT NULL,
+  `created_at` timestamp NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id`),
+  KEY `idx_reported_by` (`reported_by`),
+  KEY `idx_claimed_by` (`claimed_by`),
+  CONSTRAINT `fk_items_reported_by` 
+    FOREIGN KEY (`reported_by`) REFERENCES `users` (`identifier`) 
+    ON UPDATE CASCADE ON DELETE SET NULL,
+  CONSTRAINT `fk_items_claimed_by` 
+    FOREIGN KEY (`claimed_by`) REFERENCES `users` (`identifier`) 
+    ON UPDATE CASCADE ON DELETE SET NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
 
 ---
 
@@ -270,3 +325,41 @@ If you want, I can next:
 * Or show **database schema + API routes**
 
 Just call us 👍
+
+***installation***
+
+***system requirements:***
+
+windows 10+
+minimum i3 processor
+Vscode software
+
+A. Extract Folder and open in VSCODE and initialize following library dependencies
+(internet connection needed)
+
+1. npm init -y		initializes react js
+2. npm install express	initializes express library
+3. npm install MySQL	//helps us interface with MySQL server
+4. npm install dotenv	//helps us store db configs and pwds even from git
+5. npm install nodemon --save-dev	//autoupdates our saves
+6. npm install cors	//for making calls from frontend to backend
+
+
+
+========================================Android App========================
+*run in vscode +internetconnection*
+
+npm install @capacitor/core
+npm install -D @capacitor/cli
+====================== Startup instructions===================
+navigate into the directory(consider the directory structure attached)
+
+1. npm rund dev ----initiate react 
+2. node server.js ----initiate the server services
+
+must run this every after edits for the mobile app to update configs
+1. npm run build
+2. npx cap sync
+3. npx cap open android ***You must have Android OS installed in you computer
+
+

@@ -16,11 +16,5 @@ w3react
         src         //          React source files.
 
 --------------------------------------------------------------
-sample accounts
 
-Username		Password		Role
-
-MBA9072			812273			Student
-
-pmukasa@ucu.ac.ug	password123		Admin
 
